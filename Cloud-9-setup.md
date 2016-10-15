@@ -21,7 +21,7 @@ port = 5432
 
 You need to manually start pg
 
-`service start postgresql start`
+`sudo service postgresql start`
 
 Go into pg and create a role the default `ubuntu` user
 
