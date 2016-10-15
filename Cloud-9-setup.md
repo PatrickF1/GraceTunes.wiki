@@ -1,3 +1,9 @@
+## NOTE
+If pg has already been set up but the cloud 9 workspace is shut down, you need to manually start pg.
+
+`sudo service postgresql start`
+
+# Setup
 `rvm install ruby-2.2.5`
 
 `gem install rails -v 4.2.6`
