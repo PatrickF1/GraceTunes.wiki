@@ -8,7 +8,7 @@ Rails 4.2.6
 * `gem install rails -v 4.2.6`
 
 PostgreSQL 9.5.3
-* `brew install pgsql`
+* `brew install postgresql`
 * `createdb tunes_dev`
 * `createdb tunes_test`
 * `rake db:schema:load`
