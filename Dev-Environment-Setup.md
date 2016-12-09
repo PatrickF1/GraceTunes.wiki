@@ -5,7 +5,7 @@ Ruby 2.2.5
 * Install Rbenv and run `rbenv install 2.2.5`
 
 Rails 4.2.6 and rest of gems
-* `gem install bundle'
+* `gem install bundler`
 * `bundle install`
 
 PostgreSQL 9.5.3
