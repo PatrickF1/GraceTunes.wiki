@@ -1,3 +1,5 @@
+THE FEATURE REQUIRING TESSERACT HAS BEEN CANCELLED. THIS IS NOT REQUIRED FOR YOUR ENVIRONMENT.
+
 We need to use an older version of tesseract because the gem does not support the latest version, `3.04`.
 
 ##On OSX
