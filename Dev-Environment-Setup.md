@@ -10,9 +10,7 @@ Rails 4.2.6 and rest of gems
 
 PostgreSQL 9.5.3
 * `brew install postgresql`
-* `createdb tunes_dev`
-* `createdb tunes_test`
-* `rake db:schema:load`
+* `rake db:setup` (will setup both dev and test db)
 * `rake db:fixtures:load` (only if you want to seed your DB with test fixtures)
 
 Git 2 (not fully compatible with Git 1)
