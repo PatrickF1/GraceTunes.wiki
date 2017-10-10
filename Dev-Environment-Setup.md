@@ -19,8 +19,8 @@ Heroku CLI (for running the app locally and deployment)
 * [https://devcenter.heroku.com/articles/heroku-command-line](https://devcenter.heroku.com/articles/heroku-command-line)
 
 ## Configuration
-Use `heroku local` to start the app. The command reads config vars from `.env` file into the environment before initializing the app.
-Here is a template `.env` file with all of the necessary config vars
+Use `heroku local` ([docs](https://devcenter.heroku.com/articles/heroku-local)) to start the app. The command reads config vars from `.env` file into the environment before initializing the app.
+Here is a template `.env` file with all of the necessary config vars.
 ```
 PORT=3000
 RAILS_ENV=development
