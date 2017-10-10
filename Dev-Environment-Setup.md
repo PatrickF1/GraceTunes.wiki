@@ -24,8 +24,8 @@ Here is a template `.env` file with all of the necessary variables
 ```
 PORT=3000
 RAILS_ENV=development
-GOOGLE_CLIENT_ID=(ask Patrick)
-GOOGLE_CLIENT_SECRET=(ask Patrick)
+GOOGLE_CLIENT_ID=(ask Patrick or get your own)
+GOOGLE_CLIENT_SECRET=(ask Patrick or get your own)
 SECRET_KEY_BASE=(generate your own with rails secret)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
