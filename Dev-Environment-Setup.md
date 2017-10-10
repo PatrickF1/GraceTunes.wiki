@@ -10,8 +10,8 @@ Rails 5.1.1 and rest of gems
 
 PostgreSQL 9.5.3
 * `brew install postgresql`
-* `rake db:setup` (will setup both dev and test db)
-* `rake db:fixtures:load` (only if you want to seed your DB with test fixtures)
+* `rails db:setup` (will setup both dev and test db)
+* `rails db:fixtures:load` (only if you want to seed your DB with test fixtures)
 
 Git 2 (not fully compatible with Git 1)
 * [https://git-scm.com/book/en/v1/Getting-Started-Installing-Git](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git)
