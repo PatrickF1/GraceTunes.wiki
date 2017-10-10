@@ -1,4 +1,3 @@
-# Dev Environment Setup
 ## Stack
 Ruby 2.4.1
 * Install RVM and run `rvm install ruby-2.4.1` OR
