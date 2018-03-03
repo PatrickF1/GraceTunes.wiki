@@ -40,3 +40,9 @@ SourceTree
 Postico
 * [https://eggerapps.at/postico](https://eggerapps.at/postico/)
 
+## Heroku Setup (Admin only)
+```
+brew install heroku
+heroku login (run in root directory of folder)
+heroku git:remote -a gracetunes
+```
