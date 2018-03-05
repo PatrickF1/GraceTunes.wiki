@@ -21,9 +21,7 @@ Heroku CLI (for running the app locally and deploying)
 * [https://devcenter.heroku.com/articles/heroku-command-line](https://devcenter.heroku.com/articles/heroku-command-line)
 
 ## Configuration
-To control the "knobs" or settings of GraceTunes, we use a `.env` file that specifies a set of config vars. On all initialization, these values are inserted into the shell environment and the app in turns reads in these values from the environment. Here is a template `.env` file.
-
-Use `heroku local` ([docs](https://devcenter.heroku.com/articles/heroku-local)) to start the app. The command reads config vars from `.env` file into the shell environment before initializing the app. The app in turns retrieves important values from the shell environment.
+To control the "knobs" or settings of GraceTunes, we use a `.env` file that specifies a set of config vars. On app initialization, these values are inserted into the shell environment and the app in turns reads in these values from the environment. Here is a template `.env` file.
 
 ```
 PORT=3000
