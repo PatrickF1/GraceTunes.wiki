@@ -21,14 +21,14 @@ Heroku CLI (for running the app locally and deploying)
 * [https://devcenter.heroku.com/articles/heroku-command-line](https://devcenter.heroku.com/articles/heroku-command-line)
 
 ## Configuration
-To control the "knobs" or settings of GraceTunes, we use a `.env` file that specifies a set of config vars. On app initialization, these values are inserted into the shell environment and the app in turns reads in these values from the environment. Here is a template `.env` file.
+To control the knobs and secrets used by the app, we use a `.env` file that contains a set of key-value pairs. It is not checked into git. On app initialization, these key-value pairs are inserted into the shell environment. In turn, the app reads in these values from the environment. Here is a template `.env` file.
 
 ```
 PORT=3000
 RAILS_ENV=development
 GOOGLE_CLIENT_ID=(ask Patrick or get your own)
 GOOGLE_CLIENT_SECRET=(ask Patrick or get your own)
-SECRET_KEY_BASE=(generate your own with `rails secret`)
+SECRET_KEY_BASE=(generate your own with rails secret)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
 REQUEST_SONG_URL=https://docs.google.com/forms/d/e/1FAIpQLSe4zko5wg2FfTfTGGAVENnARWfg-4AJSQqz54BlWdagBhKISA/viewform?usp=sf_link
