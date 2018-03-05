@@ -30,10 +30,3 @@ SECRET_KEY_BASE=(generate your own with rails secret)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
 ```
-
-## Heroku Setup (Admin only)
-```
-brew install heroku
-heroku login (run in root directory of folder)
-heroku git:remote -a gracetunes
-```
