@@ -1,18 +1,18 @@
 ## Installing Stack
 Ruby 2.4.1
 * Install Rbenv to manage Ruby installations and gems: `brew install rbenv`
+* Run and follow the instructions of `rbenv init`
 * Then install the correct version of Ruby: `rbenv install 2.4.1`
 
 Rails 5.1.1 and rest of gems
 * `gem install bundler`
-* run and follow the instructions of `rbenv init`
 * `bundle install`
 
 Database
 * `brew install postgresql`
-* `brew services start postgresql` (to have `launchd` start postgresql now and restart at login)
-* `rails db:setup` (will setup both dev and test db)
-* `rails db:fixtures:load` (only if you want to seed your DB with test fixtures)
+* To have `launchd` start postgresql now and restart at login: `brew services start postgresql`
+* Setup both dev and test databases: `rails db:setup`
+* If you want to seed the dev DB with test fixtures: `rails db:fixtures:load`
 
 Git 2 (not fully compatible with Git 1)
 * [https://git-scm.com/book/en/v1/Getting-Started-Installing-Git](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git)
