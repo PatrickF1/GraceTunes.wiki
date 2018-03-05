@@ -7,8 +7,9 @@ Rails 5.1.1 and rest of gems
 * `gem install bundler`
 * `bundle install`
 
-PostgreSQL 9.5.3
+Database
 * `brew install postgresql`
+* `brew services start postgresql`
 * `rails db:setup` (will setup both dev and test db)
 * `rails db:fixtures:load` (only if you want to seed your DB with test fixtures)
 
