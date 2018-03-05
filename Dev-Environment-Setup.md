@@ -30,15 +30,6 @@ SECRET_KEY_BASE=(generate your own with rails secret)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
 ```
-## Useful Tools
-RVM (Rbenv is fine)
-* [https://rvm.io](https://rvm.io/)
-
-SourceTree
-* [https://www.sourcetreeapp.com](https://www.sourcetreeapp.com/)
-
-Postico
-* [https://eggerapps.at/postico](https://eggerapps.at/postico/)
 
 ## Heroku Setup (Admin only)
 ```
