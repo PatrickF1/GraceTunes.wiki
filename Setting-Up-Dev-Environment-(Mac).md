@@ -1,10 +1,10 @@
 ## Installing Stack
 Ruby 2.4.1
-* Install RVM and run `rvm install ruby-2.4.1` OR
 * Install Rbenv and run `rbenv install 2.4.1`
 
 Rails 5.1.1 and rest of gems
 * `gem install bundler`
+* run and follow the instructions of `rbenv init`
 * `bundle install`
 
 Database
