@@ -9,7 +9,7 @@ Rails 5.1.1 and rest of gems
 
 Database
 * `brew install postgresql`
-* `brew services start postgresql`
+* `brew services start postgresql` (to have `launchd` start postgresql now and restart at login)
 * `rails db:setup` (will setup both dev and test db)
 * `rails db:fixtures:load` (only if you want to seed your DB with test fixtures)
 
