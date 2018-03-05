@@ -1,4 +1,4 @@
-## Stack
+## Installing Stack
 Ruby 2.4.1
 * Install RVM and run `rvm install ruby-2.4.1` OR
 * Install Rbenv and run `rbenv install 2.4.1`
@@ -29,4 +29,5 @@ GOOGLE_CLIENT_SECRET=(ask Patrick or get your own)
 SECRET_KEY_BASE=(generate your own with rails secret)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
+REQUEST_SONG_URL=https://docs.google.com/forms/d/e/1FAIpQLSe4zko5wg2FfTfTGGAVENnARWfg-4AJSQqz54BlWdagBhKISA/viewform?usp=sf_link
 ```
