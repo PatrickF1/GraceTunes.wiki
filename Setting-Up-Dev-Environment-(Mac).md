@@ -28,11 +28,12 @@ PORT=3000
 RAILS_ENV=development
 GOOGLE_CLIENT_ID=(ask Patrick or get your own)
 GOOGLE_CLIENT_SECRET=(ask Patrick or get your own)
-SECRET_KEY_BASE=(generate your own with rails secret)
+SECRET_KEY_BASE=(generate your own with `rails secret`)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
 REQUEST_SONG_URL=https://docs.google.com/forms/d/e/1FAIpQLSe4zko5wg2FfTfTGGAVENnARWfg-4AJSQqz54BlWdagBhKISA/viewform?usp=sf_link
 ```
 The Google config vars are used to authenticate with Google's API (https://console.developers.google.com/).
+
 ## Running the App
 `heroku local` and then navigate to `localhost:3000`
