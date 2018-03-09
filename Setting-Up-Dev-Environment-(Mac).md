@@ -37,3 +37,9 @@ The Google config vars are used to authenticate with Google's API (https://conso
 
 ## Running the App
 `heroku local` and then navigate to `localhost:3000`
+
+## Tricks
+Pull production database
+```
+heroku pg:pull DATABASE_URL tunes_dev
+```
