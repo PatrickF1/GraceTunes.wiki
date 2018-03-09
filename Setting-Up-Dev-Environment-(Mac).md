@@ -41,5 +41,6 @@ The Google config vars are used to authenticate with Google's API (https://conso
 ## Tricks
 Pull production database
 ```
+dropdb tunes_dev
 heroku pg:pull DATABASE_URL tunes_dev
 ```
