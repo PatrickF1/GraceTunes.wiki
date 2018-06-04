@@ -9,4 +9,9 @@ Deploy current (including non-master) branch to staging.
 ```
 git push staging -f `git rev-parse --abbrev-ref HEAD`:master
 ```
+
+You'll probably want to set the production app as the default app.
+```
+git config heroku.remote gracetunes
+```
 Access the app at http://gtunes-staging.herokuapp.com/.
