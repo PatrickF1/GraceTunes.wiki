@@ -32,6 +32,8 @@ SECRET_KEY_BASE=(generate your own with rails secret)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
 REQUEST_SONG_URL=https://docs.google.com/forms/d/e/1FAIpQLSe4zko5wg2FfTfTGGAVENnARWfg-4AJSQqz54BlWdagBhKISA/viewform?usp=sf_link
+API_USERNAME=(whatever you want)
+API_PASSWORD=(whatever you want)
 ```
 The Google config vars are used to authenticate with Google's API (https://console.developers.google.com/).
 
@@ -39,7 +41,7 @@ The Google config vars are used to authenticate with Google's API (https://conso
 `heroku local` and then navigate to `localhost:3000`
 
 ## Tricks
-Pull production database
+Use copy of the production database locally
 ```
 dropdb tunes_dev
 heroku pg:pull DATABASE_URL tunes_dev
