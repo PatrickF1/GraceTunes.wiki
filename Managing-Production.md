@@ -19,7 +19,7 @@ heroku run rails db:migrate
 heroku restart
 ```
 ## Useful Commands
-Copy data from production to staging
+Set config vars using this command. Remember that whenever config vars are changed, the app is automatically restarted.
 ```
-heroku pg:copy gracetunes::DATABASE_URL DATABASE_URL --app gtunes-staging
+heroku config:set KEY1=VALUE1 KEY2=VALUE2
 ```
