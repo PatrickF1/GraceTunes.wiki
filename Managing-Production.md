@@ -9,7 +9,11 @@ heroku git:remote -a gracetunes
 ```
 git push heroku
 ```
-
+If there are DB migrations to be run
+```
+heroku run rails db:migrate
+heroku restart
+```
 ## Useful Commands
 Copy data from production to staging
 ```
