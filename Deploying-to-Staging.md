@@ -14,4 +14,8 @@ Now that there are two Heroku apps connected, many heroku apps will require you 
 ```
 git config heroku.remote gracetunes
 ```
+Copy data from production to staging
+```
+heroku pg:copy gracetunes::DATABASE_URL DATABASE_URL --app gtunes-staging
+```
 Access the app at http://gtunes-staging.herokuapp.com/.
