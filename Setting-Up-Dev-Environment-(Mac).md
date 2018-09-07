@@ -1,7 +1,7 @@
 ## Installing Stack
 Ruby 2.4.1
 * Install Rbenv to manage Rubies: `brew install rbenv`
-* Run and follow the instructions of `rbenv init`
+* Run and follow the instructions printed by `rbenv init`
 * Then install the correct version of Ruby: `rbenv install 2.4.1`
 
 Rails 5.1.1 and rest of gems
@@ -15,9 +15,11 @@ Database
 * If you want to seed the dev DB with test fixtures: `bundle exec rails db:fixtures:load`
 
 Git 2 (not fully compatible with Git 1)
+* `brew install git`
 * [https://git-scm.com/book/en/v1/Getting-Started-Installing-Git](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git)
 
 Heroku CLI (for running the app locally and deploying)
+* `brew install heroku`
 * [https://devcenter.heroku.com/articles/heroku-command-line](https://devcenter.heroku.com/articles/heroku-command-line)
 
 ## Configuration
