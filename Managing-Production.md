@@ -23,3 +23,8 @@ Set config vars using this command. Remember that whenever config vars are chang
 ```
 heroku config:set KEY1=VALUE1 KEY2=VALUE2
 ```
+
+`psql` into the production database
+```
+heroku pg:psql
+```
