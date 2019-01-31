@@ -28,7 +28,7 @@ Follow the feature branch workflow. (https://www.atlassian.com/git/tutorials/com
   * Before a PR can be merged, it must be signed off by at least one of the reviewers.
 * Always use squash and merge to merge a PR.
 
-## Code-reviews
+## Code reviews
 * Designated code-reviewers should try to give feedback as soon as possible.
 * Stay on topic of the PR when giving feedback. If there's something unrelated to the PR, code-reviewers can point it out but the author does not have to address it in that PR.
 * Code-reviewers should approve when they are satisfied with the code and the code meets the following requirements.
