@@ -3,7 +3,7 @@
 We have a staging environment set up where we can safely test changes and play around with data.
 
 To begin, add the git remote for the Heroku app.
-```
+```sh
 git remote add staging https://git.heroku.com/gtunes-staging.git # bash/zsh users
 git remote add staging https://git.heroku.com/gtunes-staging.git # fish users
 ```
