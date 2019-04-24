@@ -16,9 +16,9 @@ git push staging -f (git rev-parse --abbrev-ref HEAD):master # fish users
 Access the app at http://gtunes-staging.herokuapp.com/.
 
 ## Set A Default Heroku App
-Now that there are two Heroku apps connected, many heroku apps will require you to specify which app you want to run the command on. To avoid this, you can set the production app as the default app.
+Now that there are two Heroku apps connected, many heroku commands will require you to specify which app you want to run the command on. To avoid this, you can set the staging app as the default app.
 ```
-git config heroku.remote gracetunes
+git config heroku.remote staging
 ```
 
 ## Useful Commands
