@@ -9,6 +9,8 @@ Then, link the local repository to Heroku by running this in the root directory 
 heroku git:remote -a gracetunes
 ```
 
+If you already had the staging app set up, you may want to [set a default heroku remote](https://github.com/GracepointMinistries/GraceTunes/wiki/Managing-Staging#set-a-default-heroku-app) to avoid having to provide the `--app` option for every heroku command.
+
 ## Deployment
 ```
 git push heroku
