@@ -34,6 +34,10 @@ heroku pg:psql
 ## Debugging
 Tail the logs with
 ```
-heroku logs
+heroku logs --tail
+```
+Open papertrail logs
+```
+heroku addons:open papertrail
 ```
 Could it be a Heroku status? See https://status.heroku.com/
