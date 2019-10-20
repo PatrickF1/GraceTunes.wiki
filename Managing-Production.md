@@ -30,3 +30,10 @@ heroku config:set KEY1=VALUE1 KEY2=VALUE2
 ```
 heroku pg:psql
 ```
+
+## Debugging
+Tail the logs with
+```
+heroku logs
+```
+Could it be a Heroku status? See https://status.heroku.com/
