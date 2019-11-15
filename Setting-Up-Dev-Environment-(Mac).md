@@ -11,7 +11,8 @@ Rails 5.1.1 and rest of gems
 Database
 * `brew install postgresql`
 * To have `launchd` start postgresql now and restart at login: `brew services start postgresql`
-* Setup both dev and test databases: `bundle exec rails db:setup` (`bundle exec` makes sure you are using the Ruby gems specified in your `Gemfile` to run the command following it)
+* `createuser --superuser gracetunes_user` (`gracetunes_user` is the user used to connect to the database on all the development and test environments)
+* Create the tables on both the dev and test databases: `bundle exec rails db:setup` (`bundle exec` makes sure you are using the Ruby gems specified in your `Gemfile` to run the command following it)
 * If you want to seed the dev DB with test fixtures: `bundle exec rails db:fixtures:load`
 
 Git 2 (not fully compatible with Git 1)
