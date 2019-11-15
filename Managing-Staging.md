@@ -5,7 +5,6 @@ We have a staging environment set up where we can safely test changes and play a
 To begin, add the git remote for the Heroku app.
 ```
 git remote add staging https://git.heroku.com/gtunes-staging.git
-git remote add staging https://git.heroku.com/gtunes-staging.git
 ```
 
 Deploy current (including non-master) branch to staging.
