@@ -29,8 +29,8 @@ To control the knobs and secrets used by the app, we use a `.env` file that cont
 ```
 PORT=3000
 RAILS_ENV=development
-GOOGLE_CLIENT_ID=(ask Patrick or get your own)
-GOOGLE_CLIENT_SECRET=(ask Patrick or get your own)
+GOOGLE_CLIENT_ID=(ask Patrick or get your own at https://console.developers.google.com/)
+GOOGLE_CLIENT_SECRET=(same as above)
 SECRET_KEY_BASE=(generate your own with `bundle exec rails secret`)
 WEB_CONCURRENCY=1
 FEEDBACK_URL=https://docs.google.com/a/gpmail.org/forms/d/e/1FAIpQLSegoVnPJYmNTDHiCVJxBEk515GQGlVCQ_ny0ONedWdBtu7cLQ/viewform?usp=sf_link
