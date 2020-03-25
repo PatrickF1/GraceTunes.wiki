@@ -38,7 +38,7 @@ REQUEST_SONG_URL=https://docs.google.com/forms/d/e/1FAIpQLSe4zko5wg2FfTfTGGAVENn
 API_USERNAME=(whatever you want)
 API_PASSWORD=(whatever you want)
 ```
-The Google config vars are used to authenticate with Google's API (https://console.developers.google.com/).
+The Google config vars are used to authenticate with Google's API. You can generate your own at https://console.developers.google.com > Enable APIS > Search "Contact".
 
 ## Running the App
 `heroku local` and then navigate to `localhost:3000`
