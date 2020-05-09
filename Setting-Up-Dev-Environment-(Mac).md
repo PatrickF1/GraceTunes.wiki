@@ -2,7 +2,7 @@
 Ruby 2.4.1
 * Install Rbenv to manage Rubies: `brew install rbenv`
 * Run and follow the instructions printed by `rbenv init`
-* Then install the correct version of Ruby: `rbenv install 2.4.1`
+* Then install the correct version of Ruby: `rbenv install 2.5.7`
 
 Rails 5.1.1 and rest of gems
 * `gem install bundler`
