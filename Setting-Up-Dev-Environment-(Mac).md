@@ -1,8 +1,8 @@
 ## Installing the Stack
-Ruby 2.4.1
+Ruby 2.7.2
 * Install Rbenv to manage Rubies: `brew install rbenv`
 * Run and follow the instructions printed by `rbenv init`
-* Then install the correct version of Ruby: `rbenv install 2.5.7`
+* Then install the correct version of Ruby: `rbenv install 2.7.2`
 
 Rails 5.1.1 and rest of gems
 * `gem install bundler`
