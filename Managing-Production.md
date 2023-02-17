@@ -1,7 +1,7 @@
 ## Heroku Setup
 First, install the Heroku CLI and login
 ```
-brew install heroku
+brew tap heroku/brew && brew install heroku
 heroku login
 ```
 Then, link the local repository to Heroku by running this in the root directory of the repository
