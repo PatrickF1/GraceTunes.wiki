@@ -41,3 +41,6 @@ Open papertrail logs
 heroku addons:open papertrail
 ```
 Could it be a Heroku status? See https://status.heroku.com/
+
+# Google API
+GraceTunes using Google's OAuth to authenticate users. The credentials are located [here](https://console.cloud.google.com/apis/credentials/oauthclient/461890429831-2rroq1fb0171edv2jds3da5da2kr94b3.apps.googleusercontent.com?project=inlaid-micron-146706). To get access to them, ask Patrick.
