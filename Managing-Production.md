@@ -13,7 +13,7 @@ If you already had the staging app set up, you may want to [set a default heroku
 
 ## Deployment
 ```
-git push heroku
+git push gracetunes
 ```
 If there are DB migrations to be run
 ```
