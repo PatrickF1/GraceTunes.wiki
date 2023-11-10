@@ -40,7 +40,7 @@ Open papertrail logs
 ```
 heroku addons:open papertrail
 ```
-Could it be a Heroku status? See https://status.heroku.com/
+Could it be a Heroku outage? See https://status.heroku.com/
 
 # Other
 ## Google API
