@@ -23,7 +23,7 @@ git config heroku.remote staging
 ## Useful Commands
 Copy data from production to staging
 ```
-heroku pg:copy gracetunes::DATABASE_URL DATABASE_URL --app gtunes-staging
+heroku pg:copy gracetunes::DATABASE_URL DATABASE_URL --app gracetunes-staging
 ```
 Get the recent logs from staging
 ```
