@@ -15,11 +15,15 @@ If you already had the staging app set up, you may want to [set a default heroku
 ```
 git push gracetunes
 ```
-If there are DB migrations to be run
+If there are DB migrations to run
 ```
 heroku run rails db:migrate
 heroku restart
 ```
+
+Rollback by going to the Heroku UI > Overview > All activity > Roll back to here.
+Can also go through CLI but not as simple.
+
 ## Useful Commands
 Set config vars using this command. Remember that whenever config vars are changed, the app is automatically restarted.
 ```
