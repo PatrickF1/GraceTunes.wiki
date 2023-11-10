@@ -27,5 +27,5 @@ heroku pg:copy gracetunes::DATABASE_URL DATABASE_URL --app gracetunes-staging
 ```
 Get the recent logs from staging
 ```
-heroku logs --app gtunes-staging
+heroku logs --app gracetunes-staging
 ```
