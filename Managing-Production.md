@@ -51,7 +51,7 @@ Could it be a Heroku outage? See https://status.heroku.com/
 GraceTunes using Google's OAuth to authenticate users. The credentials are located [here](https://console.cloud.google.com/apis/credentials/oauthclient/461890429831-2rroq1fb0171edv2jds3da5da2kr94b3.apps.googleusercontent.com?project=inlaid-micron-146706). To get access to them, ask Patrick.
 
 ## Route 53
-GraceTune's domain is managed in Route 53. Contract Bryant Cheung for help managing it.
+GraceTune's domain is managed in Route 53. The entries have a TTL of 2 days. Contract Bryant Cheung for help managing it.
 
 ## SSL Certs
 These are managed by Heroku.
