@@ -1,0 +1,31 @@
+# Setting up Heroku custom domains
+- Why didn't the custom domain work until I enabled automated SSL certs? because the Rails app had `config.force_ssl = true`, which redirected it to https port 443 and without certs, there was no point in Rails listening on that port.
+- After setting `config.force_ssl = false`, how come the http page would still automatically redirect to https? Because by that point, Chrome's security features had cached that the domain uses https and automatically redirects to https. Deleting that cache HTTPS cache entry worked. https://superuser.com/questions/565409/how-to-stop-an-automatic-redirect-from-http-to-https-in-chrome
+- The Heroku DNS Target (e.g. vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com) is what is called the canonical name, right? yes
+- When DNS resolvers cache a domain that is aliased to another one through a CNAME, it caches the other domain name and not the IP address(es), right? Yes. I see from https://serverfault.com/questions/718434/does-a-client-cache-the-ip-of-a-cname-dns-request-or-the-other-domain and that the CNAME record is cached separately from the A record
+```
+dig gracetunes.acts2.network
+
+; <<>> DiG 9.10.6 <<>> gracetunes.acts2.network
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 10088
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 5, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;gracetunes.acts2.network.      IN      A
+
+;; ANSWER SECTION:
+gracetunes.acts2.network. 172794 IN     CNAME   vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com.
+vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com. 4 IN A 18.205.36.100
+vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com. 4 IN A 52.204.242.176
+vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com. 4 IN A 54.157.58.70
+vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com. 4 IN A 54.162.128.250
+
+;; Query time: 71 msec
+;; SERVER: 100.100.100.100#53(100.100.100.100)
+;; WHEN: Wed Nov 15 10:41:10 PST 2023
+;; MSG SIZE  rcvd: 182
+```
