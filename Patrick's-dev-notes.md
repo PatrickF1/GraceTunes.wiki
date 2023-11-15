@@ -1,4 +1,5 @@
 # Setting up Heroku custom domains
+- How do custom domains work in DNS terms? Heroku sets up a DNS target that provides the A records (which has the actual IP addresses) and and then you configure your domain to alias a subdomain to that DNS target using a CNAME record.
 - Why didn't the custom domain work until I enabled automated SSL certs? because the Rails app had `config.force_ssl = true`, which redirected it to https port 443 and without certs, there was no point in Rails listening on that port.
 - After setting `config.force_ssl = false`, how come the http page would still automatically redirect to https? Because by that point, Chrome's security features had cached that the domain uses https and automatically redirects to https. Deleting that cache HTTPS cache entry worked. https://superuser.com/questions/565409/how-to-stop-an-automatic-redirect-from-http-to-https-in-chrome
 - The Heroku DNS Target (e.g. vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com) is what is called the canonical name, right? yes
