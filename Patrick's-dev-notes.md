@@ -2,6 +2,13 @@
 - Why didn't the custom domain work until I enabled automated SSL certs? because the Rails app had `config.force_ssl = true`, which redirected it to https port 443 and without certs, there was no point in Rails listening on that port.
 - After setting `config.force_ssl = false`, how come the http page would still automatically redirect to https? Because by that point, Chrome's security features had cached that the domain uses https and automatically redirects to https. Deleting that cache HTTPS cache entry worked. https://superuser.com/questions/565409/how-to-stop-an-automatic-redirect-from-http-to-https-in-chrome
 - The Heroku DNS Target (e.g. vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com) is what is called the canonical name, right? yes
+- How come I can't load the Heroku DNS targets in my browser? Quoting https://help.heroku.com/3EUIOIVB/why-can-t-i-access-herokudns-com-cname-endpoints-in-my-browser
+```
+herokudns.com endpoints are not directly browsable and are only to be used as CNAME targets for DNS. 
+The Heroku routing layer uses the Host header from the client to ensure the correct application responds to a request - 
+this needs to be set to the value of your custom domain (if you have one set up) to route to the correct application. 
+As a result, you cannot access your application by visiting the herokudns.com address directly.
+```
 - When DNS resolvers cache a domain that is aliased to another one through a CNAME, it caches the other domain name and not the IP address(es), right? Yes. I see from https://serverfault.com/questions/718434/does-a-client-cache-the-ip-of-a-cname-dns-request-or-the-other-domain and that the CNAME record is cached separately from the A record
 ```
 dig gracetunes.acts2.network
