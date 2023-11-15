@@ -37,3 +37,4 @@ vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com. 4 IN A 54.162.128.250
 ;; WHEN: Wed Nov 15 10:41:10 PST 2023
 ;; MSG SIZE  rcvd: 182
 ```
+- how do I see how long the TTL on the cached DNS records? It's the number in the second column in the `dig` output, which is in seconds
