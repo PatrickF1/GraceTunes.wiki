@@ -28,7 +28,6 @@ Heroku CLI (for running the app locally and deploying)
 To control the knobs and secrets used by the app, we use a `.env` file that contains a set of key-value pairs. It is not checked into git. On app initialization, these key-value pairs are inserted into the shell environment. In turn, the app reads in these values from the environment. Here is a template `.env` file.
 
 ```
-PORT=3000
 RAILS_ENV=development
 GOOGLE_CLIENT_ID=(ask Patrick or get your own at https://console.developers.google.com/)
 GOOGLE_CLIENT_SECRET=(same as above)
@@ -42,7 +41,7 @@ API_PASSWORD=(whatever you want)
 The Google config vars are used to authenticate with Google's API. You can generate your own at https://console.developers.google.com > Enable APIS > Search "Contact".
 
 ## Running the App
-`heroku local` and then navigate to `localhost:3000`
+`heroku local` and then navigate to `localhost:5001`. `heroku local` defaults the port to 5001. It does not read `.env` for a port number, but you can control the port it listens on by passing the `-p/--port` option.
 
 ## Tricks
 Make a copy of the production database to use locally
