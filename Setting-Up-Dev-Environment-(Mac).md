@@ -9,7 +9,7 @@ Rails 7.1 and rest of gems
 * `gem install bundler`
 * `bundle install`
 
-Database
+Postgres 14
 * `brew install postgresql`
 * To have `launchd` start postgresql now and restart at login: `brew services start postgresql`
 * `createuser --superuser gracetunes_user` (`gracetunes_user` is the user used to connect to the database on all the development and test environments)
