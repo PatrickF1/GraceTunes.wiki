@@ -37,6 +37,8 @@ ABOUT_URL=https://docs.google.com/document/d/e/2PACX-1vS086ZBTQU-hG5q36mUUBm8oGE
 REQUEST_SONG_URL=https://docs.google.com/forms/d/e/1FAIpQLSe4zko5wg2FfTfTGGAVENnARWfg-4AJSQqz54BlWdagBhKISA/viewform?usp=sf_link
 API_USERNAME=(whatever you want)
 API_PASSWORD=(whatever you want)
+# YJIT kills performance in dev environment, so only enable if profiling or trying to repro YJIT bug
+# RUBYOPT=--enable-yjit
 ```
 The Google config vars are used to authenticate with Google's API. You can generate your own at https://console.developers.google.com > Enable APIS > Search "Contact".
 
