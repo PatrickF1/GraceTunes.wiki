@@ -10,3 +10,6 @@
 * Test-driven development is mandatory, though if something is really difficult to test it’s okay to skip tests (up to discretion of code-reviewers). We are using MiniTest.
   * http://guides.rubyonrails.org/testing.html#rails-meets-minitest
 * Use a linter (TBD)
+
+## API design
+Follow [these principles](https://github.com/stickfigure/blog/wiki/How-to-(and-how-not-to)-design-REST-APIs).
