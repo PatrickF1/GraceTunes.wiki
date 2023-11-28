@@ -1,9 +1,10 @@
 # Exploring session storage
 ## Learning about sessions
 - https://www.justinweiss.com/articles/how-rails-sessions-work
-- https://gist.github.com/wildjcrt/6359713fa770d277927051fdeb30ebbf
+- https://guides.rubyonrails.org/security.html#session-storage
 
 ## Decrypting a local session
+Modified from https://gist.github.com/wildjcrt/6359713fa770d277927051fdeb30ebbf
 ```ruby
 def verify_and_decrypt_session_cookie(cookie, secret_key_base = Rails.application.secret_key_base)
   config = Rails.application.config
