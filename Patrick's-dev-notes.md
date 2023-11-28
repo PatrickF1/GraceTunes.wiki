@@ -1,6 +1,7 @@
 # Exploring session storage
 ## Learning about sessions
 - https://www.justinweiss.com/articles/how-rails-sessions-work
+- https://gist.github.com/wildjcrt/6359713fa770d277927051fdeb30ebbf
 
 ## Decrypting a local session
 ```ruby
@@ -9,7 +10,7 @@ def verify_and_decrypt_session_cookie(cookie, secret_key_base = Rails.applicatio
   cookie = CGI::unescape(cookie)
   salt   = config.action_dispatch.authenticated_encrypted_cookie_salt
   encrypted_cookie_cipher = config.action_dispatch.encrypted_cookie_cipher || 'aes-256-gcm'
-  serializer = ActiveSupport::MessageEncryptor::NullSerializer # use this line if you don't know your serializer
+  serializer = ActiveSupport::MessageEncryptor::NullSerializer
 
   key_generator = ActiveSupport::KeyGenerator.new(secret_key_base, iterations: 1000)
   key_len = ActiveSupport::MessageEncryptor.key_len(encrypted_cookie_cipher)
