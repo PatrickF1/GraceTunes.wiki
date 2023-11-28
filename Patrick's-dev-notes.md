@@ -1,3 +1,29 @@
+# Exploring session storage
+## Learning about sessions
+- https://www.justinweiss.com/articles/how-rails-sessions-work
+
+## Decrypting a local session
+```ruby
+def verify_and_decrypt_session_cookie(cookie, secret_key_base = Rails.application.secret_key_base)
+  config = Rails.application.config
+  cookie = CGI::unescape(cookie)
+  salt   = config.action_dispatch.authenticated_encrypted_cookie_salt
+  encrypted_cookie_cipher = config.action_dispatch.encrypted_cookie_cipher || 'aes-256-gcm'
+  serializer = ActiveSupport::MessageEncryptor::NullSerializer # use this line if you don't know your serializer
+
+  key_generator = ActiveSupport::KeyGenerator.new(secret_key_base, iterations: 1000)
+  key_len = ActiveSupport::MessageEncryptor.key_len(encrypted_cookie_cipher)
+  secret = key_generator.generate_key(salt, key_len)
+  encryptor = ActiveSupport::MessageEncryptor.new(secret, cipher: encrypted_cookie_cipher, serializer: serializer)
+
+  session_key = config.session_options[:key].freeze
+  encryptor.decrypt_and_verify(cookie, purpose: "cookie.#{session_key}")
+end
+=> :verify_and_decrypt_session_cookie
+verify_and_decrypt_session_cookie('Sp9vfigwKc534EHjUFVpfMAJvyADLCu4TrDzrDLR5KU%2BMnAhpqCQZRrouMmc6iLtDwj47LqWlddTXQgxayQFlOubjoRK1JtDoW8kCthiZDWBp%2BCDYVfIipPF4SGMaLpX8NZ7MhBVZCUYjTACGIW%2FHOmOH3f0pjVcFjrDR9tl%2BgDGZD7qNor0HmWmzu6PcLtoQ8zIJBNWKKMrOfW7Dy9T7h8mhHq
+VAX7ptyTITUpVte%2BQn9hxZJhCqGjo4qL2Z4YcgUeqSPUNKF8HEv3VEsCAzSZfCF6RCL3PqVwfWMAnQ4DnnlrLKM7owoTknmZAF84326UCf6B%2BcwmQS0Os4p3k7TqCznD5hmE6AZyYpuqs9I51nvPXtLzvswV93mpm1ReB%2F9QxRKI%3D--JybhuWBnWpxnuEHA--5g%2BHgLzbirEMkTpqm77OVQ%3D%3D')
+=> "{\"session_id\":\"42193dc27a12fca399509e6b6bb29751\",\"_csrf_token\":\"EIqxBDqpUX1Bxmig1WXekbCExnhq4LP5D1JDYfoI8tA\",\"user_email\":\"patrick.fong@gpmail.org\"}"
+```
 # Setting up Heroku custom domains
 - How do custom domains work in DNS terms? Heroku sets up a DNS target that provides the A records (which has the actual IP addresses) and and then you configure your domain to alias a subdomain to that DNS target using a CNAME record.
 - Why didn't the custom domain work until I enabled automated SSL certs? because the Rails app had `config.force_ssl = true`, which redirected it to https port 443 and without certs, there was no point in Rails listening on that port.
