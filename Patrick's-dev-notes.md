@@ -66,3 +66,5 @@ vast-raccoon-s1vn7089sg8wubmhaeqmak9g.herokudns.com. 4 IN A 54.162.128.250
 ;; MSG SIZE  rcvd: 182
 ```
 - how do I see how long the TTL on the cached DNS records? It's the number in the second column in the `dig` output, which is in seconds
+- how do I see how the steps the DNS resolver takes? `dig +trace domain.name`
+- why don't NS records contain the IP addresses of the name server? So that if the IP of the name server changes, the NS admin only need to update one DNS record, and it doesn't affect the users of the NS at all. But yes, it does require the users to do an extra lookup. https://superuser.com/questions/64255/why-are-domain-names-rather-than-ip-addresses-used-in-name-server-records
