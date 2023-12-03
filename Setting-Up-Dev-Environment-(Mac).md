@@ -13,7 +13,7 @@ Rails 7.1 and rest of gems
 Postgres 15
 * `brew install postgresql`
 * To have `launchd` start postgresql now and restart at login: `brew services start postgresql`
-* `createuser --superuser gracetunes_user` (`gracetunes_user` is the user used to connect to the database on all the development and test environments)
+* `createuser --superuser gracetunes_user` (`gracetunes_user` is the user used to connect to the database on the development and test environments)
 * Create the tables on both the dev and test databases: `bundle exec rails db:setup` (`bundle exec` makes sure you are using the Ruby gems specified in your `Gemfile` to run the command following it)
 * If you want to seed the dev DB with test fixtures: `bundle exec rails db:fixtures:load`
 * When upgrading Postgres, you'll need to re-install the `pg` gem
