@@ -1,21 +1,22 @@
 ## Installing the Stack
-Ruby 3.2.1
+Ruby 3.2.2
 * Install Rbenv to manage Rubies: `brew install rbenv`
 * Run and follow the instructions printed by `rbenv init`
-* Then install the correct version of Ruby: `rbenv install 3.2.2`
+* Then install the correct version of Ruby: `rbenv install $ruby_version`
   * If it seems to hang, add the `--verbose` flag to check the progress
-  * If rbenv doesn't list 3.2.2, try updating ruby-build: `git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build`
+  * If rbenv doesn't list $ruby_version, try updating ruby-build: `git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build`
 
 Rails 7.1 and rest of gems
 * `gem install bundler`
 * `bundle install`
 
-Postgres 14
+Postgres 15
 * `brew install postgresql`
 * To have `launchd` start postgresql now and restart at login: `brew services start postgresql`
 * `createuser --superuser gracetunes_user` (`gracetunes_user` is the user used to connect to the database on all the development and test environments)
 * Create the tables on both the dev and test databases: `bundle exec rails db:setup` (`bundle exec` makes sure you are using the Ruby gems specified in your `Gemfile` to run the command following it)
 * If you want to seed the dev DB with test fixtures: `bundle exec rails db:fixtures:load`
+* When upgrading Postgres, you'll need to re-install the `pg` gem
 
 Git 2 (not fully compatible with Git 1)
 * `brew install git`
