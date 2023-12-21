@@ -1,6 +1,7 @@
 # Replacing Unicorn with Puma
 - https://medium.com/finc-engineering/switching-to-puma-3a91575297af
 - https://about.gitlab.com/blog/2020/07/08/migrating-to-puma-on-gitlab
+- https://devcenter.heroku.com/articles/deploying-rails-applications-with-the-puma-web-server
 
 ## Evaluating thread safety
 Puma workers are threads rather than processes so we have to deal with thread safety. Potential problem spots: class variables (they are prefixed with `@@`), class methods (`def self.method`), global variables (`$global_var`), and instance methods where the instance lives on past a single web request.
