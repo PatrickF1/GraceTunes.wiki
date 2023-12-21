@@ -1,8 +1,9 @@
 # Replacing Unicorn with Puma
 - https://medium.com/finc-engineering/switching-to-puma-3a91575297af
+- https://about.gitlab.com/blog/2020/07/08/migrating-to-puma-on-gitlab
 
 ## Evaluating thread safety
-Problem spots for thread safety: class variables (they are prefixed with `@@`), class methods (`def self.method`), global variables (`$global_var`), and instance methods where the instance lives on past a single web request.
+Puma workers are threads rather than processes so we have to deal with thread safety. Potential problem spots: class variables (they are prefixed with `@@`), class methods (`def self.method`), global variables (`$global_var`), and instance methods where the instance lives on past a single web request.
 - https://www.youtube.com/watch?v=kufXhNkm5WU&t=1990s
 - https://stackoverflow.com/questions/53825135/rails-class-method-is-thread-safe
 
