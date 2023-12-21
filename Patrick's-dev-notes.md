@@ -1,3 +1,11 @@
+# Replacing Unicorn with Puma
+- https://medium.com/finc-engineering/switching-to-puma-3a91575297af
+
+## Evaluating thread safety
+Problem spots for thread safety: class variables (they are prefixed with `@@`), class methods (`def self.method`), global variables (`$global_var`), and instance methods where the instance lives on past a single web request.
+- https://www.youtube.com/watch?v=kufXhNkm5WU&t=1990s
+- https://stackoverflow.com/questions/53825135/rails-class-method-is-thread-safe
+
 # Exploring session storage
 Learning about sessions
 - https://www.justinweiss.com/articles/how-rails-sessions-work
