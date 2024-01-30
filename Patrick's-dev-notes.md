@@ -8,6 +8,9 @@ Puma workers are threads rather than processes so we have to deal with thread sa
 - https://www.youtube.com/watch?v=kufXhNkm5WU&t=1990s
 - https://stackoverflow.com/questions/53825135/rails-class-method-is-thread-safe
 - https://stackoverflow.com/questions/13715404/are-ruby-class-methods-thread-safe
+  - https://www.codewithjason.com/ruby-closures
+
+Conclusion: all the code is thread safe!
 
 # Exploring session storage
 Learning about sessions
