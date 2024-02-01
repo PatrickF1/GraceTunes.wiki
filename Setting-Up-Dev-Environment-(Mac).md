@@ -34,7 +34,6 @@ RAILS_ENV=development
 GOOGLE_CLIENT_ID=(ask Patrick or get your own at https://console.developers.google.com/)
 GOOGLE_CLIENT_SECRET=(same as above)
 SECRET_KEY_BASE=(generate your own with `bundle exec rails secret`)
-WEB_CONCURRENCY=1
 RAILS_MAX_THREADS=2
 ABOUT_URL=https://docs.google.com/document/d/e/2PACX-1vS086ZBTQU-hG5q36mUUBm8oGEgIjoZEP7w2JuyHFS9hDIAJ8WODNHVomcBJI5rZLyhukYMVrL1atjA/pub
 REQUEST_SONG_URL=https://docs.google.com/forms/d/e/1FAIpQLSe4zko5wg2FfTfTGGAVENnARWfg-4AJSQqz54BlWdagBhKISA/viewform?usp=sf_link
