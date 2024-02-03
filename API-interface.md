@@ -1,7 +1,8 @@
 # V1 API
+base path = /api/v1
 ## Songs
 ### View song
-GET /api/v1/songs/:id
+GET /songs/:id
 
 Query params: only one of these can apply at a time
 - key
@@ -9,13 +10,13 @@ Query params: only one of these can apply at a time
 - numbers
 
 ### Create song
-POST api/v1/songs
+POST /songs
 
 ### Edit song
-PUT api/v1/songs
+PUT /songs
 
 ### Search songs
-GET /api/v1/songs
+GET path/songs
 
 Query params
 - q: query
@@ -24,14 +25,14 @@ Query params
 - s: sort, can be 'Newest First', 'Most Popular First', 'Relevance'
 
 ### Delete song
-DELETE api/v1/songs/:id
+DELETE /songs/:id
 Empty response
 
 ## Audits
 ### Song history
-GET /api/v1/songs/:id/history?action=
+GET /songs/:id/history?action=
 Return list of audit objects
 
 ### Global song history
-GET /api/v1/songs/history
+GET /songs/history
 Return list of audit objects
