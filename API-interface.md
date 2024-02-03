@@ -51,9 +51,14 @@ TODO: does it make sense to implement this on the FE, or as a possible format fo
 
 ## Audits
 ### Song history
-GET /songs/:id/history?action=
+GET /audits/songs/:id
+
 Return list of audit objects
 
 ### Global song history
-GET /songs/history
-Return list of audit objects
+GET /audits/songs
+
+Query params
+- action
+
+Return a list of audit objects
