@@ -20,11 +20,13 @@ PUT /songs
 ### Search songs
 GET path/songs
 
-Query params
+Query params: purposely abbreviated to save space on url limit
 - q: query
 - k: preferred key
 - t: tempo
 - s: sort, can be 'date', 'popularity', 'relevance'
+- c: count of songs to return per page
+- p: page number, used for pagination
 
 ### Delete song
 DELETE /songs/:id
