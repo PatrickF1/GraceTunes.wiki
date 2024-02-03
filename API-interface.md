@@ -9,13 +9,19 @@ Query params: only one of these can apply at a time
 - format: 'numbers', 'no_chords'
 - key
 
+Returns the song as a JSON object.
+
 ### Create song
 POST /songs
 
 TODO: how to implement CSRF protection?
 
+Returns the song as a JSON object.
+
 ### Edit song
 PUT /songs
+
+Returns the song post-modification as a JSON object.
 
 ### Search songs
 GET/songs
@@ -36,7 +42,7 @@ Query params: purposely abbreviated to save space on url limit
 ### Delete song
 DELETE /songs/:id
 
-Empty response
+Returns 204 no content
 
 ## Audits
 ### Song history
