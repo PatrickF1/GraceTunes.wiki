@@ -1,5 +1,6 @@
 # V1 API
 base path = /api/v1
+
 ## Songs
 ### View song
 GET /songs/:id
@@ -27,6 +28,7 @@ Query params
 
 ### Delete song
 DELETE /songs/:id
+
 Empty response
 
 ## Audits
