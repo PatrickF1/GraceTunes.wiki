@@ -56,7 +56,7 @@ TODO: does it make sense to implement this on the FE, or as a possible format fo
 ### Song history
 GET /audits/songs/:id
 
-Return list of audit objects
+Return list of up to 100 of the most recent audits for the song
 
 ### Global song history
 GET /audits/songs
