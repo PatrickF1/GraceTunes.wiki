@@ -59,6 +59,7 @@ Return list of audit objects
 GET /audits/songs
 
 Query params
-- action
+- action: no filtering by action if unspecified
+    - can be 'create', 'update', 'delete'
 
 Return a list of audit objects
