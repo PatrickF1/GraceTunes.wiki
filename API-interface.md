@@ -39,7 +39,10 @@ Query params: purposely abbreviated to save space on url limit
 - n: numbers of songs to return per page, AKA page size
     - defaults to 10
 
-Returns an array of the matching songs JSON objects.
+Returns a JSON object
+- data: an array of the matching songs JSON objects
+- total_count: number of songs
+- filtered_count: number of songs after filtering
 
 ### Delete song
 DELETE /songs/:id
@@ -65,3 +68,6 @@ Query params
 - page_size, defaults to 20 if unspecified
 
 Return a list of audit objects
+- data: an array of the matching songs JSON objects
+- total_count: number of total audits
+- filtered_count: number of audits after filtering
