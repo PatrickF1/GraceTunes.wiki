@@ -28,10 +28,10 @@ Query params: purposely abbreviated to save space on url limit
 - s: sort
     - can be 'd' for date, 'p' for popularity, or 'r' for relevance
     - defaults to relevance
-- c: count of songs to return per page
-    - defaults to 10
 - p: page number, used for pagination
     - defaults to 1
+- n: numbers of songs to return per page, AKA page size
+    - defaults to 10
 
 ### Delete song
 DELETE /songs/:id
