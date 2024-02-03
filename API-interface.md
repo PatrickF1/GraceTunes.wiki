@@ -21,9 +21,10 @@ PUT /songs
 GET path/songs
 
 Query params: purposely abbreviated to save space on url limit
-- q: query
-- k: preferred key
-- t: tempo
+- q: user search query
+- k: preferred key, no filtering by key if unspecified
+- t: tempo, no filtering by tempo if unspecified
+    - can be 's' for slow, 'm' for medium, 'f' for fast
 - s: sort
     - can be 'd' for date, 'p' for popularity, or 'r' for relevance
     - defaults to relevance
