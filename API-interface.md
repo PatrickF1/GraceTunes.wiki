@@ -39,10 +39,12 @@ Query params: purposely abbreviated to save space on url limit
 - n: numbers of songs to return per page, AKA page size
     - defaults to 10
 
+Returns an array of the matching songs JSON objects.
+
 ### Delete song
 DELETE /songs/:id
 
-Returns 204 no content
+Returns 204 no content on success
 
 ## Audits
 ### Song history
