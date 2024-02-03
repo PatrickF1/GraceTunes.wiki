@@ -49,9 +49,6 @@ DELETE /songs/:id
 
 Returns 204 no content on success
 
-### Print song
-TODO: does it make sense to implement this on the FE, or as a possible format for View Song
-
 ## Audits
 ### Song history
 GET /audits/songs/:id
