@@ -24,7 +24,7 @@ PUT /songs
 Returns the song post-modification as a JSON object.
 
 ### Search songs
-GET/songs
+GET /songs
 
 Query params: purposely abbreviated to save space on url limit
 - q: user search query
