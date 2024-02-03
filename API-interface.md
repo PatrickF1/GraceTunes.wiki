@@ -24,9 +24,13 @@ Query params: purposely abbreviated to save space on url limit
 - q: query
 - k: preferred key
 - t: tempo
-- s: sort, can be 'date', 'popularity', 'relevance'
+- s: sort
+    - can be 'd' for date, 'p' for popularity, or 'r' for relevance
+    - defaults to relevance
 - c: count of songs to return per page
+    - defaults to 10
 - p: page number, used for pagination
+    - defaults to 1
 
 ### Delete song
 DELETE /songs/:id
