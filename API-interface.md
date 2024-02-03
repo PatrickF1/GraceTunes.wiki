@@ -5,9 +5,8 @@ base path = /api/v1
 GET /songs/:id
 
 Query params: only one of these can apply at a time
+- format: 'numbers', 'no_chords'
 - key
-- disable_chords
-- numbers
 
 ### Create song
 POST /songs
@@ -24,7 +23,7 @@ Query params
 - q: query
 - k: preferred key
 - t: tempo
-- s: sort, can be 'Newest First', 'Most Popular First', 'Relevance'
+- s: sort, can be 'date', 'popularity', 'relevance'
 
 ### Delete song
 DELETE /songs/:id
