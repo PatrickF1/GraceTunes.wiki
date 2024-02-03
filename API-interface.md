@@ -12,6 +12,8 @@ Query params: only one of these can apply at a time
 ### Create song
 POST /songs
 
+TODO: how to implement CSRF protection?
+
 ### Edit song
 PUT /songs
 
