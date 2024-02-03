@@ -18,7 +18,7 @@ TODO: how to implement CSRF protection?
 PUT /songs
 
 ### Search songs
-GET path/songs
+GET/songs
 
 Query params: purposely abbreviated to save space on url limit
 - q: user search query
