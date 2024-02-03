@@ -61,5 +61,7 @@ GET /audits/songs
 Query params
 - action: no filtering by action if unspecified
     - can be 'create', 'update', 'delete'
+- page_num, defaults to 1 if unspecified
+- page_size, defaults to 20 if unspecified
 
 Return a list of audit objects
