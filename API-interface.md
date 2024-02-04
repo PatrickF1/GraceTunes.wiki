@@ -26,17 +26,17 @@ Returns the song post-modification as a JSON object.
 ### Search songs
 GET /songs
 
-Query params: purposely abbreviated to save space on url limit
-- q: user search query
-- k: preferred key, no filtering by key if unspecified
-- t: tempo, no filtering by tempo if unspecified
-    - can be 's' for slow, 'm' for medium, 'f' for fast
-- s: sort
-    - can be 'd' for date, 'p' for popularity, or 'r' for relevance
+Query params
+- query: user search query
+- key: preferred key, no filtering by key if unspecified
+- tempo: tempo, no filtering by tempo if unspecified
+    - 'slow;, 'medium', or 'fast'
+- sort_by: sorts results in descending order
+    - can be 'creation_date', 'views', or 'relevance'
     - defaults to relevance
-- p: page number, used for pagination
+- page_num: page number, used for pagination
     - defaults to 1
-- n: numbers of songs to return per page, AKA page size
+- page_size: numbers of songs to return per page
     - defaults to 10
 
 Returns a JSON object
