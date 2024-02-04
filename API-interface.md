@@ -14,7 +14,7 @@ Returns the song as a JSON object.
 ### Create song
 POST /songs
 
-TODO: how to implement CSRF protection?
+Ideally, headers would include a CSRF token from the cookie to prevent request forgery. But we can skip this for now.
 
 Returns the song as a JSON object.
 
