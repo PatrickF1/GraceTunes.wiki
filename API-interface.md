@@ -32,7 +32,7 @@ Query params
 - tempo: tempo, no filtering by tempo if unspecified
     - 'slow;, 'medium', or 'fast'
 - sort_by: sorts results in descending order
-    - can be 'creation_date', 'views', or 'relevance'
+    - can be 'created_at', 'views', or 'relevance'
     - defaults to relevance
 - page_num: page number, used for pagination
     - defaults to 1
