@@ -65,6 +65,6 @@ Query params
 - page_size, defaults to 20 if unspecified
 
 Return a JSON object
-- data: an array of the matching songs JSON objects
+- data: an array of the matching audit JSON objects
 - total_count: number of total audits
 - filtered_count: number of audits after filtering
