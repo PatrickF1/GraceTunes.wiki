@@ -30,7 +30,7 @@ Query params
 - query: user search query
 - key: preferred key, no filtering by key if unspecified
 - tempo: tempo, no filtering by tempo if unspecified
-    - 'slow;, 'medium', or 'fast'
+    - 'Slow', 'Medium', or 'Fast'
 - sort_by: sorts results
     - can be 'created_at' (desc), 'views' (desc), or 'name' (asc)
     - defaults to relevance (desc)
