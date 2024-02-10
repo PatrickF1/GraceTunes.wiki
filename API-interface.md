@@ -6,7 +6,7 @@ base path = /api/v1
 GET /songs/:id
 
 Query params: only one of these can apply at a time
-- format: 'numbers', 'no_chords'
+- sheet_format: 'nashville', 'no_chords'
 - key
 
 Returns the song as a JSON object.
