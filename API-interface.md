@@ -59,7 +59,7 @@ Return list of up to 100 of the most recent audits for the song
 GET /audits/songs
 
 Query params
-- audit_action: no filtering by action if unspecified
+- audit_type: no filtering by action if unspecified
     - can be 'create', 'update', 'delete'
 - page_num, defaults to 1 if unspecified
 - page_size, defaults to 20 if unspecified
