@@ -31,9 +31,9 @@ Query params
 - key: preferred key, no filtering by key if unspecified
 - tempo: tempo, no filtering by tempo if unspecified
     - 'slow;, 'medium', or 'fast'
-- sort_by: sorts results in descending order
-    - can be 'created_at', 'views', or 'relevance'
-    - defaults to relevance
+- sort_by: sorts results
+    - can be 'created_at' (desc), 'views' (desc), or 'name' (asc)
+    - defaults to relevance (desc)
 - page_num: page number, used for pagination
     - defaults to 1
 - page_size: numbers of songs to return per page
