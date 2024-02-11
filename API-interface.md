@@ -14,6 +14,7 @@ Returns the song as a JSON object.
 ### Create song
 POST /songs
 
+The song object should be stored under "song".
 Ideally, headers would include a CSRF token from the cookie to prevent request forgery. But we can skip this for now.
 
 Returns the song as a JSON object.
@@ -21,6 +22,7 @@ Returns the song as a JSON object.
 ### Edit song
 PUT /songs
 
+The updated song object should be stored under "song".
 Returns the song post-modification as a JSON object.
 
 ### Search songs
