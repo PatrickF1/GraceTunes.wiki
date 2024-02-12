@@ -1,6 +1,3 @@
-# Building new REST API for front end
-https://github.com/stickfigure/blog/wiki/How-to-(and-how-not-to)-design-REST-APIs
-
 # Replacing Unicorn with Puma
 - https://medium.com/finc-engineering/switching-to-puma-3a91575297af
 - https://about.gitlab.com/blog/2020/07/08/migrating-to-puma-on-gitlab
