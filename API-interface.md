@@ -1,3 +1,5 @@
+API inspired by https://github.com/stickfigure/blog/wiki/How-to-(and-how-not-to)-design-REST-APIs
+
 # V1 API
 base path = /api/v1
 
