@@ -26,7 +26,7 @@ Heroku CLI (for running the app locally and deploying)
 * `brew install heroku`
 * [https://devcenter.heroku.com/articles/heroku-command-line](https://devcenter.heroku.com/articles/heroku-command-line)
 
-## Configuration
+## Environment variables
 To control the knobs and secrets used by the app, we use a `.env` file that contains a set of key-value pairs. It is not checked into git. On app initialization, these key-value pairs are inserted into the shell environment. In turn, the app reads in these values from the environment. Here is a template `.env` file.
 
 ```
@@ -43,6 +43,9 @@ API_PASSWORD=(whatever you want)
 # RUBYOPT=--enable-yjit
 ```
 The Google config vars are used to authenticate with Google's API. You can generate your own at https://console.developers.google.com > Enable APIS > Search "Contact".
+
+## Linting
+Install `rubocop` and run autocorrect on the entire repo before committing.
 
 ## Running the App
 `heroku local` and then navigate to `localhost:5001`. `heroku local` defaults the port to 5001. It does not read `.env` for a port number, but you can control the port it listens on by passing the `-p/--port` option.
