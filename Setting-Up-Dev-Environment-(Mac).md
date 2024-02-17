@@ -45,7 +45,7 @@ API_PASSWORD=(whatever you want)
 The Google config vars are used to authenticate with Google's API. You can generate your own at https://console.developers.google.com > Enable APIS > Search "Contact".
 
 ## Linting
-Install `rubocop` and run autocorrect on the entire repo before committing.
+Install [RuboCop](https://github.com/rubocop/rubocop) and run `rubocop --autocorrect` on the entire repo before committing. Warning level offenses will cause build to fail.
 
 ## Running the App
 `heroku local` and then navigate to `localhost:5001`. `heroku local` defaults the port to 5001. It does not read `.env` for a port number, but you can control the port it listens on by passing the `-p/--port` option.
