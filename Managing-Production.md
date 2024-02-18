@@ -40,9 +40,9 @@ Tail the logs with
 ```
 heroku logs --tail
 ```
-Open papertrail logs
+Open logtail
 ```
-heroku addons:open papertrail
+heroku addons:open logtail
 ```
 Could it be a Heroku outage? See https://status.heroku.com/
 
