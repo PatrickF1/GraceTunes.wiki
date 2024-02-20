@@ -19,7 +19,7 @@ Learning about sessions
 - https://guides.rubyonrails.org/security.html#session-storage
 - https://gist.github.com/wildjcrt/6359713fa770d277927051fdeb30ebbf
 
-Decrypting a local `_GraceTunes_session` cookie
+Decrypting a local `_GraceTunes_session` cookie in `rails console`
 ```ruby
 def verify_and_decrypt_session_cookie(cookie, secret_key_base = Rails.application.secret_key_base)
   config = Rails.application.config
