@@ -13,7 +13,7 @@ Puma workers are threads rather than processes so we have to deal with thread sa
 
 Conclusion: all the code is thread safe!
 
-# Exploring session storage
+# Exploring the session cookie store
 Learning about sessions
 - https://www.justinweiss.com/articles/how-rails-sessions-work
 - https://guides.rubyonrails.org/security.html#session-storage
@@ -41,6 +41,14 @@ verify_and_decrypt_session_cookie('Sp9vfigwKc534EHjUFVpfMAJvyADLCu4TrDzrDLR5KU%2
 VAX7ptyTITUpVte%2BQn9hxZJhCqGjo4qL2Z4YcgUeqSPUNKF8HEv3VEsCAzSZfCF6RCL3PqVwfWMAnQ4DnnlrLKM7owoTknmZAF84326UCf6B%2BcwmQS0Os4p3k7TqCznD5hmE6AZyYpuqs9I51nvPXtLzvswV93mpm1ReB%2F9QxRKI%3D--JybhuWBnWpxnuEHA--5g%2BHgLzbirEMkTpqm77OVQ%3D%3D')
 => "{\"session_id\":\"42193dc27a12fca399509e6b6bb29751\",\"_csrf_token\":\"EIqxBDqpUX1Bxmig1WXekbCExnhq4LP5D1JDYfoI8tA\",\"user_email\":\"patrick.fong@gpmail.org\"}"
 ```
+
+How does session cookie expiration work since the cookie doesn't contain a timestamp?
+- Quoting https://guides.rubyonrails.org/v5.2.0/security.html#session-id:
+> The session ID is generated using SecureRandom.hex which generates a random hex string
+- it seems the expiration being configured by CookieStore is merely an expire header on the cookie
+- this means our session cookies are vulnerable to replay attacks without extra work to add and check a custom timestamp date
+  - https://guides.rubyonrails.org/security.html#session-expiry
+
 # Setting up Heroku custom domains
 - How do custom domains work in DNS terms? Heroku sets up a DNS target that provides the A records (which has the actual IP addresses) and and then you configure your domain to alias a subdomain to that DNS target using a CNAME record.
 - Why didn't the custom domain work until I enabled automated SSL certs? because the Rails app had `config.force_ssl = true`, which redirected it to https port 443 and without certs, there was no point in Rails listening on that port.
