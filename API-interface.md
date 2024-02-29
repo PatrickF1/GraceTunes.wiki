@@ -3,6 +3,9 @@ API inspired by https://github.com/stickfigure/blog/wiki/How-to-(and-how-not-to)
 # V1 API
 base path = /api/v1
 
+## Authentication
+Authentication is done through the existing OAuth flow completely handled. Once the user is authenticated, the backend will return a cookie with the user's current name, role, and email.
+
 ## Songs
 ### View song
 GET /songs/:id
