@@ -46,8 +46,8 @@ How does session cookie expiration work since the cookie doesn't contain a times
 - Quoting https://guides.rubyonrails.org/v5.2.0/security.html#session-id:
 > The session ID is generated using SecureRandom.hex which generates a random hex string
 - it seems the expiration being configured by CookieStore is merely an `Expires` attribute on the Set-Cookie response header
-- this means our session cookies are vulnerable to replay attacks without extra work to add and check a custom timestamp date
-  - https://guides.rubyonrails.org/security.html#session-expiry
+- this means our session cookies are vulnerable to replay attacks without [extra work to add and check a custom timestamp date](https://guides.rubyonrails.org/security.html#session-expiry)
+- [Stackoverflow confirmation](https://stackoverflow.com/questions/78079214/how-does-rails-know-when-a-cookie-is-expired/78079622#78079622)
 
 # Setting up Heroku custom domains
 - How do custom domains work in DNS terms? Heroku sets up a DNS target that provides the A records (which has the actual IP addresses) and and then you configure your domain to alias a subdomain to that DNS target using a CNAME record.
