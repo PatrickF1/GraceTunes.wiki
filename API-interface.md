@@ -1,10 +1,10 @@
 API inspired by https://github.com/stickfigure/blog/wiki/How-to-(and-how-not-to)-design-REST-APIs
 
+## Authentication
+Authentication is done through the existing OAuth flow completely handled. Once the user is authenticated, the backend will return two cookies. One is in cleartext and has the user's current name, role, and email. The other is used for authentication and should be sent along with all API requests.
+
 # V1 API
 base path = /api/v1
-
-## Authentication
-Authentication is done through the existing OAuth flow completely handled. Once the user is authenticated, the backend will return a cookie with the user's current name, role, and email.
 
 ## Songs
 ### View song
