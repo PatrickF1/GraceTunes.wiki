@@ -46,7 +46,7 @@ How does session cookie expiration work since the cookie doesn't contain a times
 - Quoting https://guides.rubyonrails.org/v5.2.0/security.html#session-id:
 > The session ID is generated using SecureRandom.hex which generates a random hex string
 - it seems the expiration being configured by CookieStore is merely an `Expires` attribute on the Set-Cookie response header
-- this means our session cookies are [vulnerable to replay attacks](https://guides.rubyonrails.org/security.html#session-expiry) without extra work to expire cookies on the server
+- this means our session cookies are [highly vulnerable to replay attacks](https://guides.rubyonrails.org/security.html#session-expiry) without extra work to expire cookies on the server
 - [Stackoverflow confirmation](https://stackoverflow.com/questions/78079214/how-does-rails-know-when-a-cookie-is-expired/78079622#78079622)
 
 # Setting up Heroku custom domains
