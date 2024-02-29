@@ -45,7 +45,7 @@ VAX7ptyTITUpVte%2BQn9hxZJhCqGjo4qL2Z4YcgUeqSPUNKF8HEv3VEsCAzSZfCF6RCL3PqVwfWMAnQ
 How does session cookie expiration work since the cookie doesn't contain a timestamp?
 - Quoting https://guides.rubyonrails.org/v5.2.0/security.html#session-id:
 > The session ID is generated using SecureRandom.hex which generates a random hex string
-- it seems the expiration being configured by CookieStore is merely an expire header on the cookie
+- it seems the expiration being configured by CookieStore is merely an `Expires` attribute on the Set-Cookie response header
 - this means our session cookies are vulnerable to replay attacks without extra work to add and check a custom timestamp date
   - https://guides.rubyonrails.org/security.html#session-expiry
 
