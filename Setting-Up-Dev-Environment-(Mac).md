@@ -11,7 +11,7 @@ Ruby 3.2.2
   * If it seems to hang, add the `--verbose` flag to check the progress
   * If rbenv doesn't list $ruby_version, try updating ruby-build: `git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build`
 
-Rails 7.1 and rest of gems
+Rails 7.1 and rest of gems (run from inside GraceTunes repo)
 * `gem install bundler`
 * `bundle install`
 
