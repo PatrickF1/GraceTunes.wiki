@@ -11,8 +11,6 @@ Ruby 3.2.2
   * If it seems to hang, add the `--verbose` flag to check the progress
   * If rbenv doesn't list $ruby_version, try updating ruby-build: `git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build`
 
-Rails 7.1 and rest of gems (run from inside GraceTunes repo)
-* `bundle install`
 
 Postgres 15
 * `brew install postgresql`
@@ -21,6 +19,10 @@ Postgres 15
 * Create the tables on both the dev and test databases: `bundle exec rails db:setup` (`bundle exec` makes sure you are using the Ruby gems specified in your `Gemfile` to run the command following it)
 * If you want to seed the dev DB with test fixtures: `bundle exec rails db:fixtures:load`
 * When upgrading Postgres, you'll need to re-install the `pg` gem
+
+Rails 7.1 and rest of gems: run from inside GraceTunes repo
+* `bundle install`
+* if `pg` gem fails to install, make sure you have postgres 15 installed first
 
 Git 2 (not fully compatible with Git 1)
 * `brew install git`
