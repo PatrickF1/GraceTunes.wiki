@@ -29,7 +29,7 @@ Git 2 (not fully compatible with Git 1)
 * [https://git-scm.com/book/en/v1/Getting-Started-Installing-Git](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git)
 
 Heroku CLI (for running the app locally and deploying)
-* `brew install heroku`
+* `brew tap heroku/brew && brew install heroku`
 * [https://devcenter.heroku.com/articles/heroku-command-line](https://devcenter.heroku.com/articles/heroku-command-line)
 
 ## Environment variables
