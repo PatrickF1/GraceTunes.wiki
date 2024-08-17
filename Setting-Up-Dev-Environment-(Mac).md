@@ -54,6 +54,14 @@ The Google config vars are used to authenticate with Google's API. You can gener
 ## Running the App
 `heroku local` and then navigate to `localhost:5001`. `heroku local` defaults the port to 5001. It does not read `.env` for a port number, but you can control the port it listens on by passing the `-p/--port` option.
 
+### Troubleshooting
+If you get
+```
+bundler: failed to load command: puma (/Users/patrick.fong/.rbenv/versions/3.3.0/bin/puma)
+/Users/patrick.fong/.rbenv/versions/3.3.0/lib/ruby/gems/3.3.0/gems/puma-6.4.2/lib/puma/launcher.rb:312:in `write': No such file or directory @ rb_sysopen - tmp/pids/server.pid (Errno::ENOENT)
+```
+then you need to create the path `tmp/pids` within your repo
+
 ## Tricks
 Make a copy of the production database to use locally
 ```
