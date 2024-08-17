@@ -4,7 +4,7 @@ Therefore, install the RuboCop integration for your editor of choice and enable 
 Or if you prefer to manually run it, run `rubocop --autocorrect` on the entire repo before committing.
 
 ## Installing the Stack
-Ruby 3.2.2
+Ruby 3.3.0
 * Install Rbenv to manage Rubies: `brew install rbenv`
 * Run and follow the instructions printed by `rbenv init`
 * Then install the correct version of Ruby: `rbenv install $ruby_version`
