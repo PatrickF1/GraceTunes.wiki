@@ -68,3 +68,4 @@ Make a copy of the production database to use locally
 dropdb tunes_dev
 heroku pg:pull DATABASE_URL tunes_dev
 ```
+If that command fails, make sure `/opt/homebrew/opt/postgresql@15/bin` is on your PATH.
