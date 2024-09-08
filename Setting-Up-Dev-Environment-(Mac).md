@@ -68,4 +68,4 @@ Make a copy of the production database to use locally
 dropdb tunes_dev
 heroku pg:pull DATABASE_URL tunes_dev
 ```
-If that command fails, make sure `/opt/homebrew/opt/postgresql@15/bin` is on your PATH.
+If the second command fails with `pg_dump: error: aborting because of server version mismatch`, make sure `/opt/homebrew/opt/postgresql@15/bin` is on your PATH with `set --prepend PATH /opt/homebrew/opt/postgresql@15/bin`.
