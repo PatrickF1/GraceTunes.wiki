@@ -22,7 +22,8 @@ Postgres 15
 
 Rails 7.1 and rest of gems
 * run `bundle install` from inside the repo
-* if `pg` gem fails to install, make sure you have Postgres 15 installed and running
+* if `pg` gem fails to install, make sure Postgres 15 is installed, running, and its bin is added to path
+  * on Fish, you can add its bin to path with `fish_add_path /opt/homebrew/opt/postgresql@15/bin`
 
 Git 2 (not fully compatible with Git 1)
 * `brew install git`
